@@ -1,0 +1,126 @@
+[
+  {
+    "id": "what_is_assistly",
+    "question": "What is Assistly?",
+    "answer": "Assistly is a white-label customer support chatbot service designed to help businesses automate customer inquiries and support.",
+    "triggers": ["assistly", "what is assistly", "about assistly", "who are you"]
+  },
+  {
+    "id": "who_is_assistly_for",
+    "question": "Who is Assistly for?",
+    "answer": "Assistly is built for businesses, startups, agencies, and service providers who want automated customer support without building from scratch.",
+    "triggers": ["who is it for", "target users", "assistly for", "who can use assistly"]
+  },
+  {
+    "id": "white_label",
+    "question": "Is Assistly white-label?",
+    "answer": "Yes. Assistly is fully white-labeled, meaning it can be branded with your own name, logo, colors, and domain.",
+    "triggers": ["white label", "white-label", "rebrand", "custom branding"]
+  },
+  {
+    "id": "setup_time",
+    "question": "How long does setup take?",
+    "answer": "Most Assistly chatbots are set up within 24–48 hours depending on customization requirements.",
+    "triggers": ["setup time", "how long setup", "installation time", "deployment time"]
+  },
+  {
+    "id": "pricing",
+    "question": "How much does Assistly cost?",
+    "answer": "Pricing depends on your plan and customization needs. Ask about Basic, Standard, or Premium plans.",
+    "triggers": ["pricing", "cost", "price", "plans"]
+  },
+  {
+    "id": "free_trial",
+    "question": "Do you offer a free trial?",
+    "answer": "Yes, Assistly offers a limited free trial so you can test the chatbot before committing.",
+    "triggers": ["free trial", "trial", "test version", "demo access"]
+  },
+  {
+  "id": "embed_help",
+  "question": "How do I embed the chatbot?",
+  "answer": "You can embed the chatbot using an iframe. Example:\n\n<iframe src='YOUR_RENDER_URL/?client_id=default' style='width:100%;height:700px;border:0;border-radius:16px' loading='lazy'></iframe>\n\nIf you want it as a floating widget instead, tell us and we’ll set it up.",
+  "triggers": [
+    "embed", "embed the chatbot", "how do i embed", "iframe", "iframe code", "install", "installation", "add to my website",
+    "add to website", "put on my website", "website integration", "script tag", "widget"]
+  },
+  {
+  "id": "customization",
+  "question": "Can I customize the chatbot?",
+  "answer": "Yes. We can customize the branding (name, logo, colors), FAQs, tone, business hours, and contact options per client. Tell me what you want to change (logo/colors/FAQs).",
+  "triggers": ["customize", "customisation", "customization", "branding", "white label", "whitelabel", "change the color",
+    "change colors", "logo", "theme", "edit faq", "update faq", "add questions", "client branding"]
+  },
+
+  {
+    "id": "embed_code",
+    "question": "What is the embed code?",
+    "answer": "Use this: <iframe src='YOUR_RENDER_URL/?client_id=assistly' style='width:100%;height:700px;border:0;border-radius:16px' loading='lazy'></iframe>",
+    "triggers": ["embed code", "iframe code", "installation code"]
+  },
+  {
+    "id": "hosting",
+    "question": "Where is Assistly hosted?",
+    "answer": "Assistly is securely hosted in the cloud and maintained to ensure high uptime and performance.",
+    "triggers": ["hosting", "where hosted", "server", "cloud hosting"]
+  },
+  {
+    "id": "uptime",
+    "question": "Is the chatbot always online?",
+    "answer": "Yes, Assistly is designed for 24/7 availability with reliable uptime.",
+    "triggers": ["uptime", "always online", "24/7", "availability"]
+  },
+  {
+    "id": "integrations",
+    "question": "Does Assistly support integrations?",
+    "answer": "Yes, Assistly can integrate with tools like WhatsApp, email, CRM systems, and databases depending on your plan.",
+    "triggers": ["integrations", "connect tools", "api", "third party"]
+  },
+  {
+    "id": "multi_client",
+    "question": "Can I use Assistly for multiple clients?",
+    "answer": "Yes, Assistly is built to support multiple clients using separate configurations.",
+    "triggers": ["multiple clients", "multi client", "agency use", "resell"]
+  },
+  {
+    "id": "data_security",
+    "question": "Is customer data secure?",
+    "answer": "Yes, Assistly follows privacy-first principles and does not store sensitive personal data by default.",
+    "triggers": ["data security", "privacy", "safe", "secure"]
+  },
+  {
+    "id": "faq_management",
+    "question": "How do I manage FAQs?",
+    "answer": "FAQs can be managed through JSON files or a connected database depending on your setup.",
+    "triggers": ["manage faqs", "edit questions", "knowledge base", "faq update"]
+  },
+  {
+    "id": "languages",
+    "question": "Does Assistly support multiple languages?",
+    "answer": "Yes, Assistly can be configured to support multiple languages.",
+    "triggers": ["languages", "multi language", "international", "translation"]
+  },
+  {
+    "id": "analytics",
+    "question": "Does Assistly provide analytics?",
+    "answer": "Yes, higher plans include basic usage analytics and conversation insights.",
+    "triggers": ["analytics", "stats", "reports", "usage data"]
+  },
+  {
+    "id": "support",
+    "question": "What support do you offer?",
+    "answer": "Assistly provides technical support, onboarding help, and maintenance based on your plan.",
+    "triggers": ["support", "help", "assistance", "customer support"]
+  },
+  {
+    "id": "maintenance",
+    "question": "Is maintenance included?",
+    "answer": "Yes, maintenance and updates are included as part of ongoing subscription plans.",
+    "triggers": ["maintenance", "updates", "ongoing support", "bug fixes"]
+  },
+  {
+    "id": "contact_sales",
+    "question": "How do I get started?",
+    "answer": "You can get started by contacting the Assistly team for setup and onboarding.",
+    "triggers": ["get started", "sign up", "contact sales", "start now"]
+  }
+]

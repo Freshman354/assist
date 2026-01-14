@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Support Assistant</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+
+<body>
+  <div class="bg"></div>
+
+  <div class="shell">
+    <div class="card">
+
+      <!-- Header -->
+      <header class="header">
+        <div class="brandLeft">
+          <div class="brandTitle">
+            <span id="brandName">Support Assistant</span>
+          </div>
+          <div class="brandSub">FAQ + Live Agent</div>
+        </div>
+
+        <div class="headerRight">
+          <button id="themeToggle" class="iconBtn" type="button" aria-label="Toggle theme" title="Toggle theme">
+            <span id="themeIcon" aria-hidden="true">🌙</span>
+          </button>
+          <div class="pill" id="tenantPill">client: default</div>
+        </div>
+      </header>
+
+      <!-- Body -->
+      <div class="body">
+
+        <!-- Chat panel -->
+        <main class="panel">
+          <div id="chat" class="chat"></div>
+
+          <div class="composer">
+            <input id="input" class="input" placeholder="Type your message..." autocomplete="off" />
+            <button id="sendBtn" class="sendBtn" aria-label="Send">
+              <span class="sendArrow">➤</span>
+            </button>
+          </div>
+
+          <div class="tip">
+            Tip: type <b>agent</b> for contact options.
+          </div>
+        </main>
+
+        <!-- Quick actions -->
+        <aside class="quick">
+          <button class="quickBtn hintBtn" data-text="business hours">business hours</button>
+          <button class="quickBtn hintBtn" data-text="contact">contact</button>
+          <button class="quickBtn hintBtn" data-text="pricing">pricing</button>
+        </aside>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

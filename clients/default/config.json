@@ -1,0 +1,27 @@
+{
+  "brand_name": "Demo Support Bot",
+  "logo_url": "",
+  "primary_color": "#6d28d9",
+  "accent_color": "#22c55e",
+  "tone": "friendly",
+  "welcome_message": "Hi! I’m your support assistant. Ask me anything about our services.",
+
+  "business_hours": {
+    "timezone": "Africa/Lagos",
+    "days": {
+      "mon": "9:00 AM - 5:00 PM",
+      "tue": "9:00 AM - 5:00 PM",
+      "wed": "9:00 AM - 5:00 PM",
+      "thu": "9:00 AM - 5:00 PM",
+      "fri": "9:00 AM - 5:00 PM",
+      "sat": "10:00 AM - 2:00 PM",
+      "sun": "Closed"
+    }
+  },
+
+  "contact": {
+    "whatsapp": "+123456789",
+    "email": "support@example.com",
+    "phone": ""
+  }
+}

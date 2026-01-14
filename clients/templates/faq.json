@@ -1,0 +1,8 @@
+[
+  {
+    "id": "sample_1",
+    "question": "What is your return policy?",
+    "answer": "We accept returns within 7 days (unused, with receipt).",
+    "triggers": ["return policy", "returns", "refund", "money back"]
+  }
+]

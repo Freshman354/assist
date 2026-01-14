@@ -1,0 +1,20 @@
+[
+  {
+    "id": "services",
+    "question": "What do you do?",
+    "answer": "We provide customer support automation and FAQ chat solutions for businesses. Tell me what you need help with!",
+    "triggers": ["what do you do", "services", "what is this", "what can you help with"]
+  },
+  {
+    "id": "pricing",
+    "question": "Do you have pricing?",
+    "answer": "Yes. Pricing depends on features and setup. Type **contact** to speak with support and get a quote.",
+    "triggers": ["pricing", "price", "cost", "how much", "fees"]
+  },
+  {
+    "id": "setup_time",
+    "question": "How long does setup take?",
+    "answer": "Typical setup is 1–3 days for a basic FAQ bot, depending on the FAQ content and branding.",
+    "triggers": ["setup time", "how long", "deployment", "go live", "install"]
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "brand_name": "Client Name Here",
+  "logo_url": "https://example.com/logo.png",
+  "primary_color": "#0ea5e9",
+  "accent_color": "#22c55e",
+  "tone": "friendly",
+  "welcome_message": "Hi! How can we help you today?",
+
+  "business_hours": {
+    "timezone": "Africa/Lagos",
+    "days": {
+      "mon": "9:00 AM - 5:00 PM",
+      "tue": "9:00 AM - 5:00 PM",
+      "wed": "9:00 AM - 5:00 PM",
+      "thu": "9:00 AM - 5:00 PM",
+      "fri": "9:00 AM - 5:00 PM",
+      "sat": "Closed",
+      "sun": "Closed"
+    }
+  },
+
+  "contact": {
+    "whatsapp": "+123456789",
+    "email": "support@client.com",
+    "phone": ""
+  }
+}
